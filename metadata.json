@@ -1,0 +1,8 @@
+{
+  "name": "МетаДент — All-on-4",
+  "description": "All-on-4/6",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
